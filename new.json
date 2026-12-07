@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-06T07:55:42.311Z",
+ "updated": "2026-12-07T08:43:04.200Z",
  "songs": [
+  {
+   "id": "jXjo7Izk57Y",
+   "title": "Tenu Leke Jaana : Tiger Shroff",
+   "artist": "The Rish · Ketika S",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-07T06:54:34+00:00",
+   "views": 18220
+  },
+  {
+   "id": "bT99fA_J3xs",
+   "title": "Jannatein Kahan",
+   "artist": "Piano Instrumental · KK",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-07T05:30:36+00:00",
+   "views": 9007
+  },
+  {
+   "id": "e542rfGynYg",
+   "title": "Dil Ka Rishta Sad Version",
+   "artist": "Aishwarya Rai, Arjun Rampal, Priyanshu · Babul Supriyo, Sarika Kapoor",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-07T05:30:34+00:00",
+   "views": 11220
+  },
+  {
+   "id": "WYp76LkebXM",
+   "title": "Aaropi",
+   "artist": "BANDAR",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-07T04:50:26+00:00",
+   "views": 7737
+  },
+  {
+   "id": "1EmHOPfWlmQ",
+   "title": "Lehanga",
+   "artist": "Sharry Maan · Latest Punjabi Sogs 2026",
+   "lang": "hindi",
+   "channel": "Speed Records",
+   "published": "2026-12-07T04:30:03+00:00",
+   "views": 3639
+  },
+  {
+   "id": "qpe542TE_jk",
+   "title": "Sona Kitna Sona Hai",
+   "artist": "90s Ki Wo Yaadein · 90's Movie Songs",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-07T02:30:35+00:00",
+   "views": 11062
+  },
+  {
+   "id": "58iumCvufS8",
+   "title": "Kuchh Na Kaho (Sad)",
+   "artist": "1942 A Love Story",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-06T10:30:39+00:00",
+   "views": 50988
+  },
+  {
+   "id": "FIfLn3cRcfs",
+   "title": "Dhat Teri Ki",
+   "artist": "8K/4K · Imran Khan, Esha Gupta",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-06T10:30:37+00:00",
+   "views": 151344
+  },
+  {
+   "id": "RVmNnBxbdc8",
+   "title": "90s Evergreen Songs",
+   "artist": "90s Old Is Gold · Purane Gane",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-06T10:30:09+00:00",
+   "views": 133400
+  },
+  {
+   "id": "fpQd9dP-DkA",
+   "title": "DUA : Prabhakar Raj",
+   "artist": "T-Series",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-06T10:27:42+00:00",
+   "views": 174883
+  },
   {
    "id": "E8LMsBGF-z4",
    "title": "Baatein Teri",
@@ -8,7 +98,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-06T07:30:38+00:00",
-   "views": 321
+   "views": 30646
   },
   {
    "id": "cmeJCcIVF7I",
@@ -17,7 +107,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-06T06:30:20+00:00",
-   "views": 1726
+   "views": 29963
   },
   {
    "id": "LbyCV_hC2PA",
@@ -26,16 +116,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-06T05:32:10+00:00",
-   "views": 3274
-  },
-  {
-   "id": "bwOVnAhNllU",
-   "title": "Kitni Hai Pyari Pyari",
-   "artist": "Parinda · Anil Kapoor",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-06T05:30:33+00:00",
-   "views": 4095
+   "views": 25471
   },
   {
    "id": "6Fb2cV9t7YQ",
@@ -44,7 +125,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-06T05:30:27+00:00",
-   "views": 20384
+   "views": 96072
   },
   {
    "id": "X8HIIkmT_z8",
@@ -53,7 +134,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-06T05:00:28+00:00",
-   "views": 8998
+   "views": 41224
   },
   {
    "id": "YmwbIhsbtn0",
@@ -62,7 +143,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-06T04:30:27+00:00",
-   "views": 7216
+   "views": 24080
   },
   {
    "id": "DmsAcXOBn4M",
@@ -71,7 +152,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-06T04:30:08+00:00",
-   "views": 6174
+   "views": 28916
   },
   {
    "id": "_ERSgPF3WZ4",
@@ -80,7 +161,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-06T02:30:05+00:00",
-   "views": 11290
+   "views": 81429
   },
   {
    "id": "AoA9ygUkteo",
@@ -89,7 +170,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-05T15:35:55+00:00",
-   "views": 413728
+   "views": 725735
   },
   {
    "id": "W_x8LCNuTMw",
@@ -98,7 +179,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-05T12:33:08+00:00",
-   "views": 97540
+   "views": 140574
   },
   {
    "id": "xZS7a0Qt6L0",
@@ -107,7 +188,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-05T12:30:55+00:00",
-   "views": 37369
+   "views": 85438
   },
   {
    "id": "w4voCJU9_6E",
@@ -116,7 +197,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-05T11:30:28+00:00",
-   "views": 38356
+   "views": 44533
   },
   {
    "id": "jWmLFarHKsU",
@@ -125,7 +206,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-05T10:30:32+00:00",
-   "views": 213906
+   "views": 880316
   },
   {
    "id": "yQOU4eH_mlI",
@@ -134,7 +215,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-05T10:30:16+00:00",
-   "views": 23194
+   "views": 46393
   },
   {
    "id": "b4ZUucFmGac",
@@ -143,7 +224,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-05T10:30:00+00:00",
-   "views": 539608
+   "views": 731259
   },
   {
    "id": "_eW4LzTCbzE",
@@ -152,7 +233,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-05T08:36:36+00:00",
-   "views": 14748
+   "views": 16973
   },
   {
    "id": "zVrl-bvg9nE",
@@ -161,7 +242,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-05T06:30:08+00:00",
-   "views": 74391
+   "views": 86495
   },
   {
    "id": "_nchpKVMPzU",
@@ -170,7 +251,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-05T05:30:12+00:00",
-   "views": 140556
+   "views": 186080
   },
   {
    "id": "wxca-X8_1BE",
@@ -179,7 +260,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-05T05:30:10+00:00",
-   "views": 9482
+   "views": 10564
   },
   {
    "id": "Z9Ysr8HmrR8",
@@ -188,7 +269,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-05T05:30:01+00:00",
-   "views": 215194
+   "views": 289089
   },
   {
    "id": "PX-jgYwynOg",
@@ -197,7 +278,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-05T05:00:14+00:00",
-   "views": 24701
+   "views": 26011
   },
   {
    "id": "W5f2A2cm3yQ",
@@ -206,7 +287,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-05T03:30:21+00:00",
-   "views": 120024
+   "views": 161677
   },
   {
    "id": "4UKNblRE4p0",
@@ -215,16 +296,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-05T02:30:16+00:00",
-   "views": 45999
-  },
-  {
-   "id": "eMK2q0DEpLQ",
-   "title": "Ped Chalenge",
-   "artist": "Ped Chalta Hai · Virendra Saxena",
-   "lang": "hindi",
-   "channel": "Zee Music Company",
-   "published": "2026-12-04T13:31:40+00:00",
-   "views": 27437
+   "views": 54181
   },
   {
    "id": "5s98HIarW8A",
@@ -233,7 +305,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-04T13:20:45+00:00",
-   "views": 198539
+   "views": 213868
   },
   {
    "id": "L7iXtZfjy88",
@@ -242,7 +314,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-04T12:00:01+00:00",
-   "views": 214278
+   "views": 287967
   },
   {
    "id": "Mc4YXSuYABU",
@@ -251,7 +323,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-04T11:13:22+00:00",
-   "views": 58986
+   "views": 60536
   },
   {
    "id": "HV-1UBtVANI",
@@ -260,7 +332,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-04T11:10:55+00:00",
-   "views": 36873
+   "views": 38011
   },
   {
    "id": "fe7usfO9TOA",
@@ -269,7 +341,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-04T11:10:37+00:00",
-   "views": 565097
+   "views": 639810
   },
   {
    "id": "XI3G2tYM3k0",
@@ -278,7 +350,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-04T11:07:01+00:00",
-   "views": 38365
+   "views": 39715
   },
   {
    "id": "T3IpcqAE_2w",
@@ -287,79 +359,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-04T11:01:31+00:00",
-   "views": 13506
-  },
-  {
-   "id": "93mcjUvGPyc",
-   "title": "Yeh Safar",
-   "artist": "1942 A Love Story",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-04T10:30:59+00:00",
-   "views": 42585
-  },
-  {
-   "id": "8OV6r0Giajk",
-   "title": "Soldier Soldier Meeti Baatein",
-   "artist": "Hindi Songs · 90s Hits",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-04T10:30:32+00:00",
-   "views": 51718
-  },
-  {
-   "id": "6r5LCgNy0II",
-   "title": "Tenu Leke Jaana : Tiger Shroff",
-   "artist": "The Rish · Ketika S",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T10:13:54+00:00",
-   "views": 19435
-  },
-  {
-   "id": "nIpVYiMfoB8",
-   "title": "Maa Behen: Yeh Kaisi Raat",
-   "artist": "Madhuri D, Triptii D · Shreya J,Akashdeep,Shubham S",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T06:31:14+00:00",
-   "views": 38164
-  },
-  {
-   "id": "FYHN2hznb-4",
-   "title": "Meri Umar Ke Naujawano",
-   "artist": "Dhurandhar · Ranveer Singh",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-04T06:26:33+00:00",
-   "views": 239993
-  },
-  {
-   "id": "2jmYjwjidZ0",
-   "title": "Muskurane Ki Wajah Tum Ho",
-   "artist": "Piano Instrumental · Rajkummar Rao",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-04T05:30:09+00:00",
-   "views": 26225
-  },
-  {
-   "id": "wml_v7agGCU",
-   "title": "ZARA ZARA",
-   "artist": "GEHRA HUA · Akriti Kakar",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-03T13:03:51+00:00",
-   "views": 79007
-  },
-  {
-   "id": "THhLmT6f1mo",
-   "title": "I Am A Disco Dancer 2.0",
-   "artist": "Tiger Shroff · Benny Dayal",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-03T05:51:35+00:00",
-   "views": 396427
+   "views": 14080
   },
   {
    "id": "P2LS11ogF3w",
@@ -368,7 +368,7 @@
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-12-04T17:00:30+00:00",
-   "views": 208476
+   "views": 224201
   },
   {
    "id": "LJC7mgjp5FQ",
@@ -377,7 +377,7 @@
    "lang": "english",
    "channel": "Taylor Swift",
    "published": "2026-11-19T11:00:19+00:00",
-   "views": 9445258
+   "views": 9578777
   },
   {
    "id": "hX9S94XsySk",
@@ -386,7 +386,7 @@
    "lang": "english",
    "channel": "The Weeknd",
    "published": "2026-11-12T16:00:33+00:00",
-   "views": 36714391
+   "views": 37493978
   },
   {
    "id": "uXymCnWk9LI",
@@ -395,7 +395,7 @@
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-11-06T01:00:08+00:00",
-   "views": 10116746
+   "views": 10237194
   },
   {
    "id": "nE_znSndRuQ",
@@ -404,7 +404,7 @@
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-11-06T01:00:03+00:00",
-   "views": 903219
+   "views": 913312
   },
   {
    "id": "yi24DPRG0Sg",
@@ -413,7 +413,7 @@
    "lang": "english",
    "channel": "Tate McRae",
    "published": "2026-10-23T17:15:18+00:00",
-   "views": 1982809
+   "views": 1998296
   }
  ]
 }
