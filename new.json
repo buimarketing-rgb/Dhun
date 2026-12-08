@@ -1,6 +1,195 @@
 {
- "updated": "2026-12-07T08:43:04.200Z",
+ "updated": "2026-12-08T11:05:25.433Z",
  "songs": [
+  {
+   "id": "F-Z9yfsnJfo",
+   "title": "90s Wedding Songs",
+   "artist": "90's Bollywood Songs · Shaadi Songs",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-08T10:30:21+00:00",
+   "views": 1534
+  },
+  {
+   "id": "SkMYmIu4r-k",
+   "title": "Chaar Yaar: Malang Mein",
+   "artist": "Purav Jha,Naman,Saqib,Prayrak · Prathamesh",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-08T09:37:43+00:00",
+   "views": 694
+  },
+  {
+   "id": "V2vbNRFSp-k",
+   "title": "Chaar Yaar: Sang Nache",
+   "artist": "Purav Jha,Naman,Saqib,Prayrak · Purva Mantri",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-08T09:37:32+00:00",
+   "views": 606
+  },
+  {
+   "id": "mc8TCyWPWrw",
+   "title": "Mileya",
+   "artist": "Call Me Bae Season 2 · Ananya Panday, Vihaan Samat",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-08T08:15:30+00:00",
+   "views": 10664
+  },
+  {
+   "id": "HoMZJCrAz28",
+   "title": "Nazr-E-Karam : Aditya Rikhari",
+   "artist": "Shreya Ghoshal · Between Distances",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-08T07:09:01+00:00",
+   "views": 24685
+  },
+  {
+   "id": "ULWMjhznCIA",
+   "title": "Ishq Ho Gaya",
+   "artist": "Vince XO & AKR",
+   "lang": "hindi",
+   "channel": "Zee Music Company",
+   "published": "2026-12-08T05:30:24+00:00",
+   "views": 9902
+  },
+  {
+   "id": "DQXYYfLFSDU",
+   "title": "Wohi Din Aa Gaya",
+   "artist": "Kisna",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-08T05:30:10+00:00",
+   "views": 12361
+  },
+  {
+   "id": "vv_9a6ksnfg",
+   "title": "Let's Nacho",
+   "artist": "Full Audio · Sidharth",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-08T05:30:08+00:00",
+   "views": 11201
+  },
+  {
+   "id": "xF8g_CCBQZ0",
+   "title": "VEER HANUMANA : Jubin Nautiyal",
+   "artist": "Manoj Muntashir · Shobhinaw Satyaa",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-08T04:55:57+00:00",
+   "views": 120881
+  },
+  {
+   "id": "odj8TZOqKuA",
+   "title": "Mulhajedaariyan (8K Video) Gippy Grewal",
+   "artist": "Speed Records",
+   "lang": "hindi",
+   "channel": "Speed Records",
+   "published": "2026-12-08T04:30:22+00:00",
+   "views": 7503
+  },
+  {
+   "id": "Ztw-Lg-6x2w",
+   "title": "Top 3 Hits of Dharmendra",
+   "artist": "Abhi Na Jao Chhod Kar · Saregama Carvaan Medley",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-08T03:30:32+00:00",
+   "views": 9142
+  },
+  {
+   "id": "vLUfm4pyGEg",
+   "title": "90's Hindi Sadabahar Geet",
+   "artist": "Hindi Songs · Hindi Gana",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-08T02:30:22+00:00",
+   "views": 102081
+  },
+  {
+   "id": "d4Os1czhp80",
+   "title": "Hahakaar Comedy Festival",
+   "artist": "12–13 December 2026",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-07T13:10:52+00:00",
+   "views": 14995
+  },
+  {
+   "id": "59qEoEbb58Q",
+   "title": "Farsh Pe Khoon",
+   "artist": "Student Of The Year · After Dark",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-07T12:30:03+00:00",
+   "views": 52614
+  },
+  {
+   "id": "RQzKHAc2H_0",
+   "title": "AOT: Radhe Radhe : Dulquer Salmaan",
+   "artist": "Satvika · GV Prakash",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-07T12:20:05+00:00",
+   "views": 124142
+  },
+  {
+   "id": "AeUs0Bx77x8",
+   "title": "AOT: San San Hawa Pe : Dulquer Salmaan",
+   "artist": "Satvika · GV Prakash",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-07T12:19:56+00:00",
+   "views": 163188
+  },
+  {
+   "id": "5EHUp_jtdn4",
+   "title": "The Disco Song",
+   "artist": "Alia Bhatt, Sidharth, Varun",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-07T11:49:00+00:00",
+   "views": 69084
+  },
+  {
+   "id": "PtT0NQT45c4",
+   "title": "Pardesi",
+   "artist": "Whoja Vu Remix · Dev D",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-07T11:01:15+00:00",
+   "views": 36411
+  },
+  {
+   "id": "1-wWfgDqoAQ",
+   "title": "90s Romantic Songs",
+   "artist": "90s Hindi Love Songs · 90s Hits Hindi Songs",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-07T10:30:03+00:00",
+   "views": 125315
+  },
+  {
+   "id": "Y1DJmNBKdtk",
+   "title": "Kuchh Na Kaho (Chorus)",
+   "artist": "1942 A Love Story",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-07T10:21:21+00:00",
+   "views": 29210
+  },
+  {
+   "id": "N9olOJe12eU",
+   "title": "Bum Bhole",
+   "artist": "Sukhwinder Singh · Raaj Aashoo",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-07T09:22:18+00:00",
+   "views": 28583
+  },
   {
    "id": "jXjo7Izk57Y",
    "title": "Tenu Leke Jaana : Tiger Shroff",
@@ -8,7 +197,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-07T06:54:34+00:00",
-   "views": 18220
+   "views": 174932
   },
   {
    "id": "bT99fA_J3xs",
@@ -17,7 +206,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-07T05:30:36+00:00",
-   "views": 9007
+   "views": 44974
   },
   {
    "id": "e542rfGynYg",
@@ -26,7 +215,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-07T05:30:34+00:00",
-   "views": 11220
+   "views": 58677
   },
   {
    "id": "WYp76LkebXM",
@@ -35,7 +224,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-07T04:50:26+00:00",
-   "views": 7737
+   "views": 24530
   },
   {
    "id": "1EmHOPfWlmQ",
@@ -44,7 +233,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-07T04:30:03+00:00",
-   "views": 3639
+   "views": 10902
   },
   {
    "id": "qpe542TE_jk",
@@ -53,7 +242,7 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-07T02:30:35+00:00",
-   "views": 11062
+   "views": 29571
   },
   {
    "id": "58iumCvufS8",
@@ -62,7 +251,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-06T10:30:39+00:00",
-   "views": 50988
+   "views": 69386
   },
   {
    "id": "FIfLn3cRcfs",
@@ -71,16 +260,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-06T10:30:37+00:00",
-   "views": 151344
-  },
-  {
-   "id": "RVmNnBxbdc8",
-   "title": "90s Evergreen Songs",
-   "artist": "90s Old Is Gold · Purane Gane",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-06T10:30:09+00:00",
-   "views": 133400
+   "views": 194489
   },
   {
    "id": "fpQd9dP-DkA",
@@ -89,7 +269,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-06T10:27:42+00:00",
-   "views": 174883
+   "views": 274196
   },
   {
    "id": "E8LMsBGF-z4",
@@ -98,7 +278,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-06T07:30:38+00:00",
-   "views": 30646
+   "views": 40011
   },
   {
    "id": "cmeJCcIVF7I",
@@ -107,7 +287,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-06T06:30:20+00:00",
-   "views": 29963
+   "views": 32526
   },
   {
    "id": "LbyCV_hC2PA",
@@ -116,7 +296,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-06T05:32:10+00:00",
-   "views": 25471
+   "views": 27129
   },
   {
    "id": "6Fb2cV9t7YQ",
@@ -125,7 +305,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-06T05:30:27+00:00",
-   "views": 96072
+   "views": 103645
   },
   {
    "id": "X8HIIkmT_z8",
@@ -134,7 +314,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-06T05:00:28+00:00",
-   "views": 41224
+   "views": 46199
   },
   {
    "id": "YmwbIhsbtn0",
@@ -143,7 +323,7 @@
    "lang": "hindi",
    "channel": "Saregama Music",
    "published": "2026-12-06T04:30:27+00:00",
-   "views": 24080
+   "views": 30960
   },
   {
    "id": "DmsAcXOBn4M",
@@ -152,16 +332,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-06T04:30:08+00:00",
-   "views": 28916
-  },
-  {
-   "id": "_ERSgPF3WZ4",
-   "title": "90's Wedding Songs",
-   "artist": "शादी के सुपरहिट गाने · Tujhko Hi Dulhan Banaoonga",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-06T02:30:05+00:00",
-   "views": 81429
+   "views": 32383
   },
   {
    "id": "AoA9ygUkteo",
@@ -170,16 +341,7 @@
    "lang": "hindi",
    "channel": "T-Series",
    "published": "2026-12-05T15:35:55+00:00",
-   "views": 725735
-  },
-  {
-   "id": "W_x8LCNuTMw",
-   "title": "Vrushakarma:Enchanted Devi:Naga Chaitanya,Meenakshi",
-   "artist": "B Ajaneesh Loknath ,Abby,Aniruddha",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-05T12:33:08+00:00",
-   "views": 140574
+   "views": 818148
   },
   {
    "id": "xZS7a0Qt6L0",
@@ -188,7 +350,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-05T12:30:55+00:00",
-   "views": 85438
+   "views": 114719
   },
   {
    "id": "w4voCJU9_6E",
@@ -197,178 +359,16 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-05T11:30:28+00:00",
-   "views": 44533
-  },
-  {
-   "id": "jWmLFarHKsU",
-   "title": "90s All Time Hits",
-   "artist": "90s Ke Superhit Gane · 90s Hits Hindi Songs",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-05T10:30:32+00:00",
-   "views": 880316
-  },
-  {
-   "id": "yQOU4eH_mlI",
-   "title": "Ae Mere Watan Ke Logon",
-   "artist": "Eclipsa Audio · Sky Force",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-05T10:30:16+00:00",
-   "views": 46393
-  },
-  {
-   "id": "b4ZUucFmGac",
-   "title": "Tomorrow Is Mine",
-   "artist": "Panchayat Season 5 · Jitendra Kumar",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-05T10:30:00+00:00",
-   "views": 731259
-  },
-  {
-   "id": "_eW4LzTCbzE",
-   "title": "Hits of Darshan Rawal",
-   "artist": "Dhindhora Baje Re · Ek Ladki Ko Dekha Toh Aisa Laga",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-05T08:36:36+00:00",
-   "views": 16973
-  },
-  {
-   "id": "zVrl-bvg9nE",
-   "title": "Tirkit",
-   "artist": "Dhindora",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-05T06:30:08+00:00",
-   "views": 86495
-  },
-  {
-   "id": "_nchpKVMPzU",
-   "title": "Lagda Na Jee",
-   "artist": "Amrinder Gill · Speed Records",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-05T05:30:12+00:00",
-   "views": 186080
-  },
-  {
-   "id": "wxca-X8_1BE",
-   "title": "My Name Is Laila",
-   "artist": "Pucca Badmash · Alka Yagnik",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-05T05:30:10+00:00",
-   "views": 10564
-  },
-  {
-   "id": "Z9Ysr8HmrR8",
-   "title": "FOSHO : GURU RANDHAWA",
-   "artist": "BHUSHAN KUMAR",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-05T05:30:01+00:00",
-   "views": 289089
-  },
-  {
-   "id": "PX-jgYwynOg",
-   "title": "Raanjhan Aaya",
-   "artist": "Kala Shah Kala · Full Audio",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-05T05:00:14+00:00",
-   "views": 26011
-  },
-  {
-   "id": "W5f2A2cm3yQ",
-   "title": "1 year of Dhurandhar",
-   "artist": "Ranveer Singh · Shashwat Sachdev",
-   "lang": "hindi",
-   "channel": "Saregama Music",
-   "published": "2026-12-05T03:30:21+00:00",
-   "views": 161677
-  },
-  {
-   "id": "4UKNblRE4p0",
-   "title": "HIndi Sadabahar Gaane",
-   "artist": "90's Evergreen Hits Songs · Bollywood Gaane",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-05T02:30:16+00:00",
-   "views": 54181
-  },
-  {
-   "id": "5s98HIarW8A",
-   "title": "Heartless: Soniye 8K",
-   "artist": "Adhyayan Suman · KK",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T13:20:45+00:00",
-   "views": 213868
-  },
-  {
-   "id": "L7iXtZfjy88",
-   "title": "Agar Tum Mil Jao",
-   "artist": "Video · Emraan Hashmi, Shamita Shetty",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-04T12:00:01+00:00",
-   "views": 287967
-  },
-  {
-   "id": "Mc4YXSuYABU",
-   "title": "Vrushakarma: Swag of Arjun",
-   "artist": "Naga Chaitanya, Meenakshi · B. Ajaneesh Loknath,Aniruddha,Numan",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T11:13:22+00:00",
-   "views": 60536
-  },
-  {
-   "id": "HV-1UBtVANI",
-   "title": "Vrushakarma: Chalo Padhave",
-   "artist": "Naga Chaitanya, Meenakshi · B. Ajaneesh Loknath,Jaskaran,Arafat",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T11:10:55+00:00",
-   "views": 38011
-  },
-  {
-   "id": "fe7usfO9TOA",
-   "title": "Paheli",
-   "artist": "Panchayat Season 5 · Jitendra Kumar",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-04T11:10:37+00:00",
-   "views": 639810
-  },
-  {
-   "id": "XI3G2tYM3k0",
-   "title": "Vrushakarma: Enchanted Devi",
-   "artist": "Naga Chaitanya,Meenakshi · B. Ajaneesh Loknath ,Abby,Aniruddha",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T11:07:01+00:00",
-   "views": 39715
-  },
-  {
-   "id": "T3IpcqAE_2w",
-   "title": "Vrushakarma: Chalo Padhave Pathos",
-   "artist": "Naga Chaitanya,Meenakshi · B Ajaneesh Loknath,Jaskaran,Arafat",
-   "lang": "hindi",
-   "channel": "T-Series",
-   "published": "2026-12-04T11:01:31+00:00",
-   "views": 14080
+   "views": 45936
   },
   {
    "id": "P2LS11ogF3w",
    "title": "expectations (feat. Chappell Roan) (remix/VEVO Footnotes)",
-   "artist": "Olivia Rodrigo",
+   "artist": "Olivia Rodrigo, Chappell Roan",
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-12-04T17:00:30+00:00",
-   "views": 224201
+   "views": 233532
   },
   {
    "id": "LJC7mgjp5FQ",
@@ -377,7 +377,7 @@
    "lang": "english",
    "channel": "Taylor Swift",
    "published": "2026-11-19T11:00:19+00:00",
-   "views": 9578777
+   "views": 9695109
   },
   {
    "id": "hX9S94XsySk",
@@ -386,7 +386,7 @@
    "lang": "english",
    "channel": "The Weeknd",
    "published": "2026-11-12T16:00:33+00:00",
-   "views": 37493978
+   "views": 38319727
   },
   {
    "id": "uXymCnWk9LI",
@@ -395,7 +395,7 @@
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-11-06T01:00:08+00:00",
-   "views": 10237194
+   "views": 10349914
   },
   {
    "id": "nE_znSndRuQ",
@@ -404,16 +404,7 @@
    "lang": "english",
    "channel": "Olivia Rodrigo",
    "published": "2026-11-06T01:00:03+00:00",
-   "views": 913312
-  },
-  {
-   "id": "yi24DPRG0Sg",
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "lang": "english",
-   "channel": "Tate McRae",
-   "published": "2026-10-23T17:15:18+00:00",
-   "views": 1998296
+   "views": 923871
   }
  ]
 }
