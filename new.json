@@ -1,6 +1,177 @@
 {
- "updated": "2026-12-23T06:21:36.156Z",
+ "updated": "2026-12-24T06:30:54.449Z",
  "songs": [
+  {
+   "id": "8-Im6sBHOnQ",
+   "title": "Chhor Denge 8K : Parampara Tandon",
+   "artist": "Sachet-Parampara · Nora Fatehi, Ehan Bhat",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-24T05:30:38+00:00",
+   "views": 11942
+  },
+  {
+   "id": "CRYxzkXm90A",
+   "title": "Humko Sirf Tumse Pyar Hai",
+   "artist": "Barsaat · Bobby Deol",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-24T05:30:17+00:00",
+   "views": 2947
+  },
+  {
+   "id": "iXEeMUwpF6A",
+   "title": "Dil Ko Hazar Bar",
+   "artist": "Emraan Hashmi, Mallika Sherawat",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-24T04:30:27+00:00",
+   "views": 2334
+  },
+  {
+   "id": "fZOmZDuEbFA",
+   "title": "Yeh Junoon",
+   "artist": "Audio · Mustafa Zahid",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-24T04:30:14+00:00",
+   "views": 1958
+  },
+  {
+   "id": "0hCh8sruIlg",
+   "title": "Gud Naal Ishq Mitha",
+   "artist": "Ek Ladki Ko Dekha Toh Aisa Laga · Anil Kapoor, Sonam Kapoor, Rajkummar",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-24T03:30:32+00:00",
+   "views": 6824
+  },
+  {
+   "id": "R272f2OuKdc",
+   "title": "90's Evergreen Songs",
+   "artist": "Hindi Sadabahar Gaane · Bollywood Songs",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-24T02:30:30+00:00",
+   "views": 8519
+  },
+  {
+   "id": "gyp2Dkv_Fng",
+   "title": "Aaya Karo : R DYNO",
+   "artist": "T-Series",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T13:38:13+00:00",
+   "views": 47963
+  },
+  {
+   "id": "HwZNNhBWmRY",
+   "title": "Hindi Evergreen Songs",
+   "artist": "Old Is Gold · Hindi Love Songs",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-23T13:30:24+00:00",
+   "views": 29851
+  },
+  {
+   "id": "3-tUFdgTiY0",
+   "title": "Chal Anjaane",
+   "artist": "Batwara 1947",
+   "lang": "hindi",
+   "channel": "Zee Music Company",
+   "published": "2026-12-23T12:30:36+00:00",
+   "views": 46252
+  },
+  {
+   "id": "DFHEG-UatKU",
+   "title": "Govinda Hit Songs Collection",
+   "artist": "Station · 90s Hindi Gane",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-23T11:46:23+00:00",
+   "views": 15637
+  },
+  {
+   "id": "n2XIuFqvquU",
+   "title": "90s Evergreen Songs",
+   "artist": "90s Hits Hindi Songs · Hindi Gane",
+   "lang": "hindi",
+   "channel": "Tips Official",
+   "published": "2026-12-23T11:30:18+00:00",
+   "views": 91138
+  },
+  {
+   "id": "T-WfaYoEFOc",
+   "title": "AOT: Sapnon Mein : Dulquer Salmaan",
+   "artist": "Satvika · GV Prakash",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T11:21:18+00:00",
+   "views": 52036
+  },
+  {
+   "id": "XJGglUxJbA0",
+   "title": "AOT: Khabon Ke Rang : Dulquer Salmaan",
+   "artist": "Satvika · GV Prakash",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T11:21:04+00:00",
+   "views": 79661
+  },
+  {
+   "id": "KFlFmG2PBM8",
+   "title": "Saahiba",
+   "artist": "Mr & Mrs Grey · Nithya Menen, Vivek Oberoi",
+   "lang": "hindi",
+   "channel": "Zee Music Company",
+   "published": "2026-12-23T10:30:00+00:00",
+   "views": 33259
+  },
+  {
+   "id": "cwQ6ND9ay1c",
+   "title": "Dil Tu Sambhal Lega Na",
+   "artist": "Adhure Hum Adhure Tum · Imran Khan, Bhumi Pednekar",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T08:54:51+00:00",
+   "views": 9692
+  },
+  {
+   "id": "KmD0rmU3018",
+   "title": "Dil Tu Sambhal Lega Na",
+   "artist": "Acoustic Version · Adhure Hum Adhure Tum",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T08:52:30+00:00",
+   "views": 14163
+  },
+  {
+   "id": "_mR9LlyHbtQ",
+   "title": "In Your Eyes (Daaru)",
+   "artist": "Call Me Bae Season 2 · Ananya Panday",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-23T08:36:06+00:00",
+   "views": 1533806
+  },
+  {
+   "id": "ztTAKliaAt4",
+   "title": "Love You Zindagi",
+   "artist": "DnB · Anjana Padmanabhan",
+   "lang": "hindi",
+   "channel": "Sony Music India",
+   "published": "2026-12-23T07:00:52+00:00",
+   "views": 18072
+  },
+  {
+   "id": "9mLw8h3eKWM",
+   "title": "Baaghi 4: Marjaana 8K",
+   "artist": "Tiger Shroff, Harnaaz, Sanjay D, Sonam B · B Praak,Siddhaant,Sameer",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T05:31:43+00:00",
+   "views": 112534
+  },
   {
    "id": "EUq08VugJmw",
    "title": "Zara Dekh Mera Deewanapan",
@@ -8,7 +179,25 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-23T05:30:38+00:00",
-   "views": 2046
+   "views": 41073
+  },
+  {
+   "id": "m0lgf9hx-Wk",
+   "title": "Baaghi 4: Guzaara 8K",
+   "artist": "Tiger Shroff,Harnaaz · Josh Brar,Parampara,Kumaar",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-23T05:30:09+00:00",
+   "views": 412965
+  },
+  {
+   "id": "oNwQ7OSIMC4",
+   "title": "Rise Song (Hindi)",
+   "artist": "SlumDog 33 Temple Road · Vijay Sethupathi",
+   "lang": "hindi",
+   "channel": "Zee Music Company",
+   "published": "2026-12-23T05:30:01+00:00",
+   "views": 25826
   },
   {
    "id": "C8PB6ny5jPs",
@@ -17,7 +206,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-23T05:00:14+00:00",
-   "views": 1595
+   "views": 22952
   },
   {
    "id": "alr-C7FvhFI",
@@ -26,7 +215,7 @@
    "lang": "hindi",
    "channel": "Speed Records",
    "published": "2026-12-23T04:30:31+00:00",
-   "views": 1138
+   "views": 11091
   },
   {
    "id": "zJsLzuVjons",
@@ -35,7 +224,16 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-23T04:24:40+00:00",
-   "views": 2988
+   "views": 49232
+  },
+  {
+   "id": "RbhyaY0hVmo",
+   "title": "Paani Paani",
+   "artist": "BADSHAH · Jacqueline Fernandez",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-23T03:30:21+00:00",
+   "views": 163723
   },
   {
    "id": "_3sNW6t4080",
@@ -44,7 +242,16 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-23T02:30:19+00:00",
-   "views": 4546
+   "views": 38399
+  },
+  {
+   "id": "1J999PL2E9M",
+   "title": "Tu Main Hum : Akhil Sachdeva",
+   "artist": "Showkid · Crevixa",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-22T14:12:39+00:00",
+   "views": 48834
   },
   {
    "id": "g-5e9vSsmaU",
@@ -53,7 +260,25 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-22T13:30:06+00:00",
-   "views": 77876
+   "views": 358011
+  },
+  {
+   "id": "4AIcCX1rI04",
+   "title": "Aake Mil : Juss",
+   "artist": "MixSingh · Gurinder Bawa",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-22T13:02:01+00:00",
+   "views": 32080
+  },
+  {
+   "id": "LXnxRDBfGcE",
+   "title": "Dekhiye Jahaan Jaiye Kahin",
+   "artist": "Batwara 1947",
+   "lang": "hindi",
+   "channel": "Zee Music Company",
+   "published": "2026-12-22T12:30:35+00:00",
+   "views": 33648
   },
   {
    "id": "ugpoKu3Id-I",
@@ -62,7 +287,16 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-22T12:00:36+00:00",
-   "views": 65613
+   "views": 94951
+  },
+  {
+   "id": "wK21yw5JRhc",
+   "title": "Adhure Hum Adhure Tum",
+   "artist": "Imran Khan · Bhumi Pednekar",
+   "lang": "hindi",
+   "channel": "T-Series",
+   "published": "2026-12-22T11:33:37+00:00",
+   "views": 56368
   },
   {
    "id": "TbImv5LDUY0",
@@ -71,7 +305,16 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-22T10:30:13+00:00",
-   "views": 97756
+   "views": 258742
+  },
+  {
+   "id": "w3OEp_EbZ6Q",
+   "title": "Gunmaaster G9 Title Track",
+   "artist": "Emraan Hashmi, Genelia, Aparshakti, Bassick, Bappi Da",
+   "lang": "hindi",
+   "channel": "Saregama Music",
+   "published": "2026-12-22T09:30:27+00:00",
+   "views": 119445
   },
   {
    "id": "r9Q02eAlr0M",
@@ -80,7 +323,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-22T09:30:13+00:00",
-   "views": 12650
+   "views": 14533
   },
   {
    "id": "EyBjCyiY4tg",
@@ -89,7 +332,7 @@
    "lang": "hindi",
    "channel": "Sony Music India",
    "published": "2026-12-22T09:06:52+00:00",
-   "views": 18742
+   "views": 22621
   },
   {
    "id": "qPRgXjC4gKs",
@@ -98,169 +341,34 @@
    "lang": "hindi",
    "channel": "Tips Official",
    "published": "2026-12-22T07:52:53+00:00",
-   "views": 17499
+   "views": 23628
   },
   {
-   "id": "qpXhNVUwLTM",
-   "title": "90s Hits Hindi Songs",
-   "artist": "90s Purane Gane · 90s Old Is Gold",
+   "id": "AZRMJof4K2Q",
+   "title": "THE SOUL OF YELLAMMA (HINDI)",
+   "artist": "Devi Sri Prasad · Venu Yeldandi",
    "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-22T06:16:24+00:00",
-   "views": 14901
+   "channel": "T-Series",
+   "published": "2026-12-22T07:30:01+00:00",
+   "views": 3832371
   },
   {
-   "id": "K0h_poQEcsI",
-   "title": "Jo Pyaar Karta Hai Pagal Ban Jata Hai",
-   "artist": "Yeh Raaste Hai Pyar Ke",
+   "id": "Okuw0AbuzDk",
+   "title": "Ittefaq Se (Raat Baaki) 8K Video",
+   "artist": "Ittefaq · Sidharth Malhotra",
    "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-22T05:30:00+00:00",
-   "views": 60393
+   "channel": "Saregama Music",
+   "published": "2026-12-22T06:30:28+00:00",
+   "views": 34990
   },
   {
-   "id": "IGTQtNo1FPQ",
-   "title": "Generator Song",
-   "artist": "Anurag Saikia, Anand Bajpai, JUNO",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-22T05:00:15+00:00",
-   "views": 29271
-  },
-  {
-   "id": "96cDSONh5XA",
-   "title": "Akh Ni Launde",
-   "artist": "Sabba · Speed Records",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-22T04:30:19+00:00",
-   "views": 157327
-  },
-  {
-   "id": "cmeEHCyIOP0",
-   "title": "Dheere Dheere Pyar Ko",
-   "artist": "90's Bollywood Superhit Songs · Hindi Love Songs",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-22T02:30:10+00:00",
-   "views": 94167
-  },
-  {
-   "id": "yQel-tqf6vU",
-   "title": "Hits Of Kumar Sanu",
-   "artist": "Superhit Songs Of Kumar Sanu · Kumar Sanu Songs",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-21T13:30:04+00:00",
-   "views": 166154
-  },
-  {
-   "id": "v8aCSsuujc0",
-   "title": "Raaja Raaja Video",
-   "artist": "Vettuvam (Hindi) · Pa Ranjith",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-21T12:30:22+00:00",
-   "views": 27408
-  },
-  {
-   "id": "S-6sK5gUgLs",
-   "title": "90s Purane Gane",
-   "artist": "90s Hindi Gane · 90 Hits Hindi Songs",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-21T10:30:32+00:00",
-   "views": 423388
-  },
-  {
-   "id": "wZ9bzLnBwwQ",
-   "title": "Dance Basanti",
-   "artist": "Emraan Hashmi, Shraddha K",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-21T10:01:06+00:00",
-   "views": 209108
-  },
-  {
-   "id": "qXVPn1oy0R8",
-   "title": "Main Tujhko Bhaga Laya Hun Tere Ghar Se 8K",
-   "artist": "Hero No.1 · Govinda, karisma",
-   "lang": "hindi",
-   "channel": "Tips Official",
-   "published": "2026-12-21T05:30:05+00:00",
-   "views": 204865
-  },
-  {
-   "id": "7-AX3RMQZCc",
-   "title": "Kikli Kalerdi",
-   "artist": "Video · Amit T, Yo Yo Honey Singh, Pinky M",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-21T05:00:21+00:00",
-   "views": 32829
-  },
-  {
-   "id": "GqKJDxo2m7A",
-   "title": "Snapchat",
-   "artist": "Jasmeen Akhtar · Speed Records",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-21T04:30:21+00:00",
-   "views": 29378
-  },
-  {
-   "id": "3qqGmHKqLUk",
-   "title": "Vele",
-   "artist": "8K/4K · Sidharth Malhotra, Varun Dhawan",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-20T12:39:47+00:00",
-   "views": 87771
-  },
-  {
-   "id": "GkFwimnTknc",
-   "title": "Laadi",
-   "artist": "Call Me Bae Season 2 · Ananya Panday",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-20T08:30:05+00:00",
-   "views": 76244
-  },
-  {
-   "id": "T9Nrt3RV2hk",
-   "title": "Mehboob Ji (8K Video) Satinder Sartaaj",
-   "artist": "Neeru Bajwa · Shayar",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-20T04:30:25+00:00",
-   "views": 144990
-  },
-  {
-   "id": "06yGtIhbu3Q",
-   "title": "Koi Naa",
-   "artist": "Audio · Shreya Ghoshal, Harnoor",
-   "lang": "hindi",
-   "channel": "Sony Music India",
-   "published": "2026-12-20T04:30:16+00:00",
-   "views": 48340
-  },
-  {
-   "id": "o2P6ulkD2LE",
-   "title": "Putt Pardesiya",
-   "artist": "Mankirt Aulakh · Speed Records",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-19T04:30:06+00:00",
-   "views": 19424
-  },
-  {
-   "id": "uo7A7Gq3fz8",
-   "title": "Fakira (Story Version) Ammy Virk",
-   "artist": "Sargun Mehta · Gurnam Bhullar",
-   "lang": "hindi",
-   "channel": "Speed Records",
-   "published": "2026-12-18T04:30:29+00:00",
-   "views": 245427
+   "id": "-zYwYL8jqbQ",
+   "title": "Loop Tour Diaries",
+   "artist": "Latin America (November & December 2026)",
+   "lang": "english",
+   "channel": "Ed Sheeran",
+   "published": "2026-12-17T16:00:38+00:00",
+   "views": 87050
   }
  ]
 }
